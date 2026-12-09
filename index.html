@@ -316,7 +316,7 @@ footer.site .label { margin-bottom: 8px; }
 
     <div class="grid">
       <!-- EDIT each card: href (listing link), img src (photo file or URL), alt, price, address, suburb, beds, baths, cars.
-           For a price like "Enquiries over $439,000" keep the <small> line; for "Auction" just write Auction.
+           For a price like "Enquiries over $419,000" keep the <small> line; for "Auction" just write Auction.
            To add or remove a listing, copy or delete a whole <a class="card"> block. -->
       <a class="card" href="https://raywhitemorrisandco.co.nz/properties/residential-for-sale/christchurch-city/bryndwr-8052/house/3620409" target="_blank" rel="noopener">
         <div class="ph"><img src="hudson.jpg" alt="Front of 44 Hudson St, Bryndwr" width="800" height="550" loading="lazy" onerror="this.style.display='none'"></div>
@@ -331,7 +331,7 @@ footer.site .label { margin-bottom: 8px; }
       <a class="card" href="https://raywhitemorrisandco.co.nz/properties/residential-for-sale/waimakariri-district/kaiapoi-7630/townhouse/3618551" target="_blank" rel="noopener">
         <div class="ph"><img src="aldersgate.jpg" alt="Front of 9b Aldersgate St, Kaiapoi" width="800" height="550" loading="lazy" onerror="this.style.display='none'"></div>
         <div class="card__body">
-          <p class="price"><small>Enquiries over</small>$439,000</p>
+          <p class="price"><small>Enquiries over</small>$419,000</p>
           <p class="addr">9b Aldersgate St <small>Kaiapoi</small></p>
           <p class="facts"><span>2 beds</span><span>1 bath</span><span>1 car</span></p>
         </div>
@@ -353,7 +353,7 @@ footer.site .label { margin-bottom: 8px; }
       </div>
 
       <!-- EDIT: each guide is one <label class="guide"> below. Set data-file to the PDF path
-           (put the PDFs in a "guides" folder next to index.html) and edit the title and line of text.
+           (the PDFs sit in the same folder as index.html; spaces in a file name are written as %20) and edit the title and line of text.
            To add or remove a guide, copy or delete a whole <label class="guide"> block. -->
       <form class="form" data-lead data-guides data-success="Thank you. Your guides are ready to download:" action="https://formspree.io/f/mqpqrvpv" method="POST" novalidate>
         <input type="hidden" name="_subject" value="Free guides request">
@@ -363,7 +363,7 @@ footer.site .label { margin-bottom: 8px; }
           <legend>Choose your guides</legend>
 
           <label class="guide">
-            <input type="checkbox" name="guides" value="Sell First or Buy First" data-file="guides/sell-first-or-buy-first.pdf">
+            <input type="checkbox" name="guides" value="Sell First or Buy First" data-file="Sell%20First%20or%20Buy%20first.pdf">
             <span class="guide__text">
               <strong>Sell First or Buy First</strong>
               <span>Choosing the order of your move shapes your finances, your stress and the outcome of the whole transition. Here is how to pick the pathway that fits you.</span>
@@ -371,7 +371,7 @@ footer.site .label { margin-bottom: 8px; }
           </label>
 
           <label class="guide">
-            <input type="checkbox" name="guides" value="Downsizing, Done Your Way" data-file="guides/downsizing-done-your-way.pdf">
+            <input type="checkbox" name="guides" value="Downsizing, Done Your Way" data-file="Downsizing%20Guide.pdf">
             <span class="guide__text">
               <strong>Downsizing, Done Your Way</strong>
               <span>A calm, practical guide to simplifying, moving and settling into your next chapter, with people alongside you at every step.</span>
@@ -379,7 +379,7 @@ footer.site .label { margin-bottom: 8px; }
           </label>
 
           <label class="guide">
-            <input type="checkbox" name="guides" value="Selling Your Family Home" data-file="guides/selling-your-family-home.pdf">
+            <input type="checkbox" name="guides" value="Selling Your Family Home" data-file="Selling%20the%20Family%20Home.pdf">
             <span class="guide__text">
               <strong>Selling Your Family Home</strong>
               <span>What it really feels like to sell the home your life happened in, and how to stop those feelings costing you money.</span>
@@ -387,7 +387,7 @@ footer.site .label { margin-bottom: 8px; }
           </label>
 
           <label class="guide">
-            <input type="checkbox" name="guides" value="Your First Home, Step by Step" data-file="guides/your-first-home-step-by-step.pdf">
+            <input type="checkbox" name="guides" value="Your First Home, Step by Step" data-file="Your%20first%20home%20Guide.pdf">
             <span class="guide__text">
               <strong>Your First Home, Step by Step</strong>
               <span>A hopeful, practical guide to buying your first home in Christchurch, with the right people beside you.</span>
